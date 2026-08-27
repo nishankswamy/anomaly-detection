@@ -146,7 +146,15 @@ tests/             21 tests
 
 ## What I'd do differently
 
-<!-- Fill this in. -->
+I tuned the synthetic data and the evaluation methodology at the same time, which
+turned into a rabbit hole — especially trying to make a CUSUM detector cleanly
+catch the sustained anomaly. I'd freeze the evaluation first (PR curves, the
+realistic base rate, per-event recall) and only then design the data to exercise
+it, so I'm not chasing a moving target on both axes. I pulled out of the CUSUM
+work rather than ship it half-right, which was the correct call, but I'd have
+reached it faster by deciding up front what "a fair test of a sustained-anomaly
+detector" even means. The finding itself — that Isolation Forest lost to the
+statistical baseline — I'd surface earlier and lean on harder.
 
 ## Known gaps
 
