@@ -1,5 +1,7 @@
 # Anomaly Detection on Security Telemetry
 
+[![tests](https://github.com/nishankswamy/anomaly-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/nishankswamy/anomaly-detection/actions/workflows/tests.yml)
+
 Statistical baselines and ML detectors on seasonal security telemetry, evaluated
 honestly at a realistic base rate. The finding is nuanced: one ML model earns
 its place, another is worse than a simple baseline, and a whole class of anomaly
